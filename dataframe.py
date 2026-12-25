@@ -30,3 +30,4 @@ c=a[a["salary"]>30000]
 print(c)
 print("===display name and department columns only===")
 print(a[["name","department"]])
+print("this i have writtent to test pull")
